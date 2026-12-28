@@ -12,12 +12,11 @@
 
 ## 下载
 
-请到 **Releases** 下载最新安装包：
+最新安装包（Windows 10 / 11，64 位）：
 
-- 打开仓库页面的 **Releases**
-- 下载 `杪津AI写作-Setup-*.exe`
+👉 https://github.com/MiaojinAIxiezuo/miaojin-writer-releases/releases/latest
 
-系统要求：Windows 10 / 11（64 位）
+文件名：`MiaojinAI-Writer-Setup-1.0.5.exe`
 
 ## 说明
 
