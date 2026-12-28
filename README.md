@@ -6,9 +6,40 @@
 
 ## 功能概览
 
-- 章节管理与长篇写作工作区
-- AI 辅助写作与对话
-- 设定、检索与创作相关工具
+- 分卷章节管理与长篇写作工作区
+- AI 对话辅助：设定、大纲、正文协同
+- 知识库与提示词管理
+- 大纲卡片、材料匹配、改写对照等创作工具
+
+## 截图
+
+### 章节写作
+
+![章节写作](docs/screenshots/02-chapter-editor.png)
+
+### 知识库 + AI 对话
+
+![知识库与AI](docs/screenshots/03-knowledge-ai.png)
+
+### 大纲卡片
+
+![大纲卡片](docs/screenshots/05-outline-cards.png)
+
+### 长篇进度
+
+![长篇进度](docs/screenshots/08-long-novel.png)
+
+### 专用提示词
+
+![专用提示词](docs/screenshots/04-prompts-ai.png)
+
+### 改写对照
+
+![改写对照](docs/screenshots/10-rewrite-compare.png)
+
+### 助手工具
+
+![助手工具](docs/screenshots/09-assistant-tools.png)
 
 ## 下载
 
@@ -21,7 +52,3 @@
 ## 说明
 
 安装并打开软件后，可在软件内查看说明与相关协议。
-
-## 截图
-
-（截图稍后补充到 `docs/screenshots/`）
