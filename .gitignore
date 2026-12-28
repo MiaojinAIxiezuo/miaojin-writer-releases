@@ -1,1 +1,7 @@
 _staging/
+
+# Agent 本地规则：只约束本机 AI，不要推到公开仓
+.cursor/
+
+# Office / editor temp files
+~$*
