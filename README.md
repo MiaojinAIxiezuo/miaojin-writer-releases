@@ -5,11 +5,14 @@
 
 同一安装包支持多语言界面（默认简体中文），可在设置中切换，不限中文用户。
 
+**官网：** [https://mulubox.com](https://mulubox.com)
+
 ## 下载
 
 最新安装包（Windows 10 / 11，64 位）：
 
-https://github.com/MiaojinAIxiezuo/miaojin-writer-releases/releases/latest
+- 官网下载：[https://mulubox.com](https://mulubox.com)
+- GitHub Releases：https://github.com/MiaojinAIxiezuo/miaojin-writer-releases/releases/latest
 
 当前文件：`MiaojinAI-Writer-Setup-1.0.5.exe`
 
